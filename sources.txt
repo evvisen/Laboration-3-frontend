@@ -1,0 +1,12 @@
+//simulera skuggor baserat på kartAPI vi pratade om
+https://github.com/ted-piotrowski/leaflet-shadow-simulator
+
+//inspiration
+https://solsida.app/
+
+
+//också möjligt att exporta data från byggnader i openstreetmap
+https://tudelft3d.github.io/3dfier/building_footprints_from_openstreetmap.html
+
+//3d map som man kan se skuggor under dagen
+https://demo.f4map.com/?lat=57.7015831&lon=11.9736444&zoom=20&camera.phi=-54.03
